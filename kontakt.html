@@ -7,6 +7,17 @@
 <meta name="claude:search" content="Ta kontakt med Quillwright Studio om spillene våre eller samarbeid.">
 <meta name="description" content="Ta kontakt med Quillwright Studio om spillene våre eller samarbeid.">
 <meta name="theme-color" content="#fcf7f2">
+<link rel="canonical" href="https://www.quillwrightstudio.no/kontakt.html">
+<link rel="alternate" hreflang="nb" href="https://www.quillwrightstudio.no/kontakt.html">
+<link rel="alternate" hreflang="en" href="https://www.quillwrightstudio.no/en/contact.html">
+<link rel="alternate" hreflang="de" href="https://www.quillwrightstudio.no/de/contact.html">
+<link rel="alternate" hreflang="fr" href="https://www.quillwrightstudio.no/fr/contact.html">
+<link rel="alternate" hreflang="es" href="https://www.quillwrightstudio.no/es/contact.html">
+<link rel="alternate" hreflang="pt-BR" href="https://www.quillwrightstudio.no/pt-br/contact.html">
+<link rel="alternate" hreflang="ja" href="https://www.quillwrightstudio.no/ja/contact.html">
+<link rel="alternate" hreflang="ko" href="https://www.quillwrightstudio.no/ko/contact.html">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://www.quillwrightstudio.no/zh-tw/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://www.quillwrightstudio.no/en/contact.html">
 <meta property="og:title" content="Kontakt – Quillwright Studio">
 <meta property="og:description" content="Ta kontakt med Quillwright Studio om spillene våre eller samarbeid.">
 <meta property="og:type" content="website">
@@ -20,7 +31,8 @@
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="ramme"><div class="topp">
 <a class="merke" href="index.html"><img src="img/fjaer-106.webp" width="106" height="110" alt="">Quillwright Studio</a>
-<nav lang="nb" aria-label="Hovedmeny"><a href="index.html">Spill</a><a href="om-oss.html">Om oss</a><a href="kontakt.html" aria-current="page">Kontakt <svg class="pil" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6.500 4H16v9.500"/></svg></a></nav>
+<nav aria-label="Hovedmeny"><a href="index.html">Spill</a><a href="om-oss.html">Om oss</a><a href="kontakt.html" aria-current="page">Kontakt <svg class="pil" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6.500 4H16v9.500"/></svg></a></nav>
+<details class="sprak"><summary aria-label="Språk: Norsk" title="Språk"><img src="img/flagg/nb.svg" width="36" height="27" alt=""><svg class="ned" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l6 6 6-6"/></svg></summary><ul><li><a href="kontakt.html" lang="nb" hreflang="nb" data-sprak="nb" aria-current="true"><img src="img/flagg/nb.svg" width="28" height="21" alt="">Norsk</a></li><li><a href="en/contact.html" lang="en" hreflang="en" data-sprak="en"><img src="img/flagg/en.svg" width="28" height="21" alt="">English</a></li><li><a href="de/contact.html" lang="de" hreflang="de" data-sprak="de"><img src="img/flagg/de.svg" width="28" height="21" alt="">Deutsch</a></li><li><a href="fr/contact.html" lang="fr" hreflang="fr" data-sprak="fr"><img src="img/flagg/fr.svg" width="28" height="21" alt="">Français</a></li><li><a href="es/contact.html" lang="es" hreflang="es" data-sprak="es"><img src="img/flagg/es.svg" width="28" height="21" alt="">Español</a></li><li><a href="pt-br/contact.html" lang="pt-BR" hreflang="pt-BR" data-sprak="pt-br"><img src="img/flagg/pt-br.svg" width="28" height="21" alt="">Português (Brasil)</a></li><li><a href="ja/contact.html" lang="ja" hreflang="ja" data-sprak="ja"><img src="img/flagg/ja.svg" width="28" height="21" alt="">日本語</a></li><li><a href="ko/contact.html" lang="ko" hreflang="ko" data-sprak="ko"><img src="img/flagg/ko.svg" width="28" height="21" alt="">한국어</a></li><li><a href="zh-tw/contact.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW" data-sprak="zh-tw"><img src="img/flagg/zh-tw.svg" width="28" height="21" alt="">繁體中文</a></li></ul></details>
 </div></header>
 <main class="ramme" id="innhold">
 <section class="helt kontakt">
@@ -39,16 +51,17 @@
 </form>
 </section>
 </main>
-<footer class="ramme bunn" lang="nb"><div>
-<span>© Quillwright Studio</span><span>Quillwright Studio Åkerholt, org.nr.&nbsp;938&nbsp;818&nbsp;045</span><a href="privacy-policy.html">Personvern</a>
+<footer class="ramme bunn"><div>
+<span>© Quillwright Studio</span><span>Quillwright Studio Åkerholt, org.nr.&nbsp;938&nbsp;818&nbsp;045</span><a href="personvern.html">Personvern</a>
 </div></footer>
+<script src="sprak.js"></script>
 <script>
 {
   const skjema = document.getElementById('skjema');
   skjema.addEventListener('submit', e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();
-    const emne = 'Melding fra nettsiden: ' + v('navn');
+    const emne = "Melding fra nettsiden: " + v('navn');
     const tekst = v('melding') + '\n\n' + v('navn') + '\n' + v('epost');
     location.href = 'mailto:reefstormsupport@gmail.com?subject=' + encodeURIComponent(emne) + '&body=' + encodeURIComponent(tekst);
   });

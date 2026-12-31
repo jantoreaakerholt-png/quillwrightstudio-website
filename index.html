@@ -4,9 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quillwright Studio</title>
+<script>
+{
+  let v=null;try{v=localStorage.getItem('sprak')}catch(e){}
+  const fra=document.referrer, inne=fra.startsWith(location.origin+'/')&&!/\/start(\.html)?$/.test(fra);
+  if(!inne&&!/bot|crawl|spider/i.test(navigator.userAgent)){
+    const alle=["nb", "en", "de", "fr", "es", "pt-br", "ja", "ko", "zh-tw"], n=(navigator.language||'en').toLowerCase(), k=n.split('-')[0];
+    if(!alle.includes(v)) v=/^(nb|nn|no)$/.test(k)?'nb':alle.find(x=>x.split('-')[0]===k)||'en';
+    if(v!=='nb') location.replace(v+'/index.html');
+  }
+}
+</script>
 <meta name="claude:search" content="Quillwright Studio lager fargerike mobilspill. Reefstorm kommer på Google Play 1. februar 2027, og Toy Tower er ute nå.">
 <meta name="description" content="Quillwright Studio lager fargerike mobilspill. Reefstorm kommer på Google Play 1. februar 2027, og Toy Tower er ute nå.">
 <meta name="theme-color" content="#fcf7f2">
+<link rel="canonical" href="https://www.quillwrightstudio.no/">
+<link rel="alternate" hreflang="nb" href="https://www.quillwrightstudio.no/">
+<link rel="alternate" hreflang="en" href="https://www.quillwrightstudio.no/en/">
+<link rel="alternate" hreflang="de" href="https://www.quillwrightstudio.no/de/">
+<link rel="alternate" hreflang="fr" href="https://www.quillwrightstudio.no/fr/">
+<link rel="alternate" hreflang="es" href="https://www.quillwrightstudio.no/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.quillwrightstudio.no/pt-br/">
+<link rel="alternate" hreflang="ja" href="https://www.quillwrightstudio.no/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.quillwrightstudio.no/ko/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://www.quillwrightstudio.no/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://www.quillwrightstudio.no/en/">
 <meta property="og:title" content="Quillwright Studio">
 <meta property="og:description" content="Quillwright Studio lager fargerike mobilspill. Reefstorm kommer på Google Play 1. februar 2027, og Toy Tower er ute nå.">
 <meta property="og:type" content="website">
@@ -20,7 +42,8 @@
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <header class="ramme"><div class="topp">
 <a class="merke" href="index.html"><img src="img/fjaer-106.webp" width="106" height="110" alt="">Quillwright Studio</a>
-<nav lang="nb" aria-label="Hovedmeny"><a href="index.html">Spill</a><a href="om-oss.html">Om oss</a><a href="kontakt.html">Kontakt <svg class="pil" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6.500 4H16v9.500"/></svg></a></nav>
+<nav aria-label="Hovedmeny"><a href="index.html">Spill</a><a href="om-oss.html">Om oss</a><a href="kontakt.html">Kontakt <svg class="pil" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6.500 4H16v9.500"/></svg></a></nav>
+<details class="sprak"><summary aria-label="Språk: Norsk" title="Språk"><img src="img/flagg/nb.svg" width="36" height="27" alt=""><svg class="ned" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l6 6 6-6"/></svg></summary><ul><li><a href="index.html" lang="nb" hreflang="nb" data-sprak="nb" aria-current="true"><img src="img/flagg/nb.svg" width="28" height="21" alt="">Norsk</a></li><li><a href="en/index.html" lang="en" hreflang="en" data-sprak="en"><img src="img/flagg/en.svg" width="28" height="21" alt="">English</a></li><li><a href="de/index.html" lang="de" hreflang="de" data-sprak="de"><img src="img/flagg/de.svg" width="28" height="21" alt="">Deutsch</a></li><li><a href="fr/index.html" lang="fr" hreflang="fr" data-sprak="fr"><img src="img/flagg/fr.svg" width="28" height="21" alt="">Français</a></li><li><a href="es/index.html" lang="es" hreflang="es" data-sprak="es"><img src="img/flagg/es.svg" width="28" height="21" alt="">Español</a></li><li><a href="pt-br/index.html" lang="pt-BR" hreflang="pt-BR" data-sprak="pt-br"><img src="img/flagg/pt-br.svg" width="28" height="21" alt="">Português (Brasil)</a></li><li><a href="ja/index.html" lang="ja" hreflang="ja" data-sprak="ja"><img src="img/flagg/ja.svg" width="28" height="21" alt="">日本語</a></li><li><a href="ko/index.html" lang="ko" hreflang="ko" data-sprak="ko"><img src="img/flagg/ko.svg" width="28" height="21" alt="">한국어</a></li><li><a href="zh-tw/index.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW" data-sprak="zh-tw"><img src="img/flagg/zh-tw.svg" width="28" height="21" alt="">繁體中文</a></li></ul></details>
 </div></header>
 <main class="ramme" id="innhold">
 <section class="helt spill">
@@ -28,7 +51,7 @@
 <p class="etikett">Kommer snart</p>
 <h1 style="font-size:inherit"><img class="logo" src="img/reefstorm-logo.webp" width="1100" height="466" alt="Reefstorm"></h1>
 <p class="slagord">Bygg basen din, forsvar øya og erobre nye farvann.</p>
-<div><p class="dato">1. februar 2027 på Google Play</p><p>Planlagt for App Store senere.</p></div>
+<div><p class="dato">1. februar 2027 på Google&nbsp;Play</p><p>Planlagt for App Store senere.</p></div>
 <a class="knapp" href="https://play.google.com/store/apps/details?id=com.quillwright.reefstorm">Utforsk Reefstorm <svg class="pil" viewBox="0 0 24 20" aria-hidden="true"><path d="M1 10h21M14.500 3l7.500 7-7.500 7"/></svg></a>
 </div>
 <img class="bilde" src="img/reefstorm-oy-1760.webp" srcset="img/reefstorm-oy-900.webp 900w, img/reefstorm-oy-1760.webp 1760w" sizes="(max-width:820px) 100vw, 860px" width="1760" height="1363" alt="Tropisk øy med to tanks på stranden, Thumper og Candy på en klippe og et krigsskip i vannet" fetchpriority="high">
@@ -38,8 +61,9 @@
 <div><p class="etikett ute">Ute nå</p><h2>Toy Tower</h2><span class="lenke">Se spillet <svg class="pil" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6.500 4H16v9.500"/></svg></span></div>
 </a>
 </main>
-<footer class="ramme bunn" lang="nb"><div>
-<span>© Quillwright Studio</span><span>Quillwright Studio Åkerholt, org.nr.&nbsp;938&nbsp;818&nbsp;045</span><a href="privacy-policy.html">Personvern</a>
+<footer class="ramme bunn"><div>
+<span>© Quillwright Studio</span><span>Quillwright Studio Åkerholt, org.nr.&nbsp;938&nbsp;818&nbsp;045</span><a href="personvern.html">Personvern</a>
 </div></footer>
+<script src="sprak.js"></script>
 </body>
 </html>
