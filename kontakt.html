@@ -35,7 +35,7 @@
 <label for="epost">E-post</label><input id="epost" name="epost" type="email" autocomplete="email" required>
 <label for="melding">Melding</label><textarea id="melding" name="melding" required></textarea>
 <button class="knapp">Send melding <svg class="pil" viewBox="0 0 24 20" aria-hidden="true"><path d="M1 10h21M14.500 3l7.500 7-7.500 7"/></svg></button>
-<p class="merknad" id="merknad" role="status">Meldingen åpnes i e-postprogrammet ditt. Du kan også skrive rett til <a href="mailto:jan_tore_aakerholt@hotmail.com">jan_tore_aakerholt@hotmail.com</a>.</p>
+<p class="merknad" id="merknad" role="status">Meldingen åpnes i e-postprogrammet ditt. Du kan også skrive rett til <a href="mailto:reefstormsupport@gmail.com">reefstormsupport@gmail.com</a>.</p>
 </form>
 </section>
 </main>
@@ -50,7 +50,7 @@
     const v = id => document.getElementById(id).value.trim();
     const emne = 'Melding fra nettsiden: ' + v('navn');
     const tekst = v('melding') + '\n\n' + v('navn') + '\n' + v('epost');
-    location.href = 'mailto:jan_tore_aakerholt@hotmail.com?subject=' + encodeURIComponent(emne) + '&body=' + encodeURIComponent(tekst);
+    location.href = 'mailto:reefstormsupport@gmail.com?subject=' + encodeURIComponent(emne) + '&body=' + encodeURIComponent(tekst);
   });
 }
 </script>
